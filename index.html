@@ -256,7 +256,7 @@
     cv.height = Math.round(H * DPR);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     groundY = Math.round(H * 0.80);
-    scaleK = clamp(Math.min(W / 430, H / 720), 0.72, 1.45);
+    scaleK = clamp(Math.min(W / 430, H / 560), 0.72, 1.6);
     buildSky();
     if (P) { P.x = (S.mode === 'start' || S.mode === 'how') ? W / 2 : clamp(P.x, 40, W - 40); }
   }
